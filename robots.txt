@@ -99,3 +99,5 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://nar-vardanyan.github.io/frank-mcp/sitemap.xml
+Sitemap: https://nar-vardanyan.github.io/frank-mcp/md/sitemap.xml
+Schemamap: https://nar-vardanyan.github.io/frank-mcp/schemamap.xml
